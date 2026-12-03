@@ -1,0 +1,297 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101010;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    background: #080808;
+    border-bottom: 1px solid #292929;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #f5f5f5;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #c9a45c;
+}
+
+.logo small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #c9a45c;
+    text-align: center;
+}
+
+.painel-label {
+    color: #c9a45c;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.container {
+    width: 84%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+.boas-vindas {
+    margin-bottom: 30px;
+}
+
+.subtitulo {
+    color: #c9a45c;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.descricao,
+.cabecalho-painel p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card-resumo,
+.painel {
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.card-resumo {
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.card-resumo:hover {
+    border-color: #c9a45c;
+    transform: translateY(-3px);
+}
+
+.card-resumo span {
+    display: block;
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card-resumo strong {
+    color: #c9a45c;
+    font-size: 30px;
+}
+
+.painel {
+    margin-bottom: 25px;
+}
+
+.cabecalho-painel {
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 20px;
+}
+
+.campo label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 9px;
+    color: #ddd;
+}
+
+.campo input {
+    width: 100%;
+    padding: 14px;
+    background: #101010;
+    border: 1px solid #393939;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo input:focus {
+    border-color: #c9a45c;
+    box-shadow: 0 0 0 2px #c9a45c22;
+}
+
+.acoes-formulario {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    background: #c9a45c;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    padding: 14px 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #e2bd75;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.btn-cancelar {
+    background: #444;
+    color: white;
+}
+
+.btn-cancelar:hover {
+    background: #555;
+}
+
+/* TABELA DE PRODUTOS */
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    color: #c9a45c;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 15px 10px;
+    border-bottom: 1px solid #393939;
+    white-space: nowrap;
+}
+
+td {
+    padding: 18px 10px;
+    border-bottom: 1px solid #292929;
+    color: #ddd;
+}
+
+tbody tr {
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: #222;
+}
+
+/* BOTÕES DA TABELA */
+
+td button {
+    padding: 9px 13px;
+    font-size: 12px;
+    margin: 2px;
+    border-radius: 4px;
+}
+
+td button:hover {
+    transform: translateY(-1px);
+}
+
+.btn-editar {
+    background: #c9a45c;
+    color: #111;
+}
+
+.btn-excluir {
+    background: #8f3535;
+    color: white;
+}
+
+.btn-excluir:hover {
+    background: #b74747;
+}
+
+footer {
+    background: #080808;
+    border-top: 1px solid #292929;
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+}
+
+@media (max-width: 700px) {
+    .topo {
+        padding: 20px 5%;
+    }
+
+    .painel-label {
+        display: none;
+    }
+
+    .container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .resumo,
+    .campos {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .painel,
+    .card-resumo {
+        padding: 18px;
+    }
+
+    .tabela-container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 550px;
+    }
+}
